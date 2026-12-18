@@ -520,7 +520,7 @@ const [cities, setCities] = useState([]);
 
   {/* Services Dropdown */}
   {openLocation && (
-    <ul className="absolute flex flex-col left-0 top-full 
+    <ul className="absolute flex flex-col right-0 top-full 
      bg-[#363534] border border-[#363534af]">
       {allLocation.map((service, idx) => (
         <Link
