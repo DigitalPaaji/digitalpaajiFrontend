@@ -8,7 +8,7 @@ import Image from "next/image";
 
 const allLocation =[
   // {name:"Surrey",link:"/location/seo-company-surrey"},
-  {name:"Brampton",link:"/location/brampton-digital-marketing-agency"},
+  {name:"Brampton Digital Marketing Agency",link:"/location/brampton-digital-marketing-agency"},
 ]
 
 
@@ -17,7 +17,7 @@ export default function ResponsiveLayout() {
   const [show, setShow] = useState(null);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
-const [openService, setOpenService] = useState(false);
+  const [openService, setOpenService] = useState(false);
 const [openLocation, setOpenLoacation] = useState(false);
 const [allservices, setAllservices] = useState([]);
 const [hoveredService, setHoveredService] = useState(null);
