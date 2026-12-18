@@ -5,12 +5,11 @@ import ReCAPTCHA from "react-google-recaptcha";
 import { toast, ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 import {
-  ArrowRight, Award, BarChart3, CalendarCheck, CheckCircle2, ChevronLeft, ChevronRight,
-  Clock, Code2, Globe, MapPin, Megaphone, MonitorSmartphone, PenTool, Play, Rocket,
+  ArrowRight, Award, BarChart3, CalendarCheck, CheckCircle2, ChevronLeft, ChevronRight, Clock, Code2, Globe, MapPin, Megaphone, MonitorSmartphone, PenTool, Play, Rocket,
   Search, Settings, ShieldCheck, ShoppingCart, Star, Store, Target, Users,
 } from "lucide-react";
 
-// Put your own artwork in /public/images with these names
+
 const IMG = {
   hero: "/Images/surrey-hero.png", // laptop + Surrey sign (transparent PNG)
   project: "/Images/construction-project.png",
@@ -21,6 +20,8 @@ const IMG = {
 
 const TYPES = ["Business Website", "E-commerce Website", "WordPress Website", "Website Redesign", "Maintenance & Support", "Other"];
 const BUDGETS = ["Under $1,000", "$1,000 – $3,000", "$3,000 – $7,000", "$7,000+"];
+
+
 
 const SERVICES = [
   [Code2, "Business Website Development", "Modern, professional websites for service-based businesses in Surrey.", "text-teal-700"],
@@ -82,11 +83,7 @@ export default function Page() {
   const move = (step) => setSlide((s) => (s + step + PROJECTS.length) % PROJECTS.length);
   const project = PROJECTS[slide];
 
-  // Hero form carries its values down to the main form, where reCAPTCHA lives
-  const quickQuote = (e) => {
-    e.preventDefault();
-    document.getElementById("contact").scrollIntoView({ behavior: "smooth" });
-  };
+
 
   const submit = async (e) => {
     e.preventDefault();
@@ -136,27 +133,22 @@ export default function Page() {
 
   return (
     <main className="overflow-hidden bg-[#fbf8f0] text-gray-800">
-      <ToastContainer theme="colored" />
+          <ToastContainer theme="colored" />
+               <section className="relative overflow-hidden bg-[#f7f9fc]">            
+          <div className="absolute right-0 top-0 h-[500px] w-[500px] rounded-full bg-blue-100/50 blur-[120px]" />
+     <div className="absolute bottom-0 left-0 h-[350px] w-[350px] rounded-full bg-indigo-100/40 blur-[100px]" />
+      <div className="relative mx-auto grid max-w-7xl items-center gap-12 px-5 py-16 sm:px-8 lg:grid-cols-[1.1fr_0.9fr] lg:py-24">
 
-      {/* HERO */}
-
-<section className="relative overflow-hidden bg-[#f7f9fc]">
-  {/* Subtle background decoration */}
-  <div className="absolute right-0 top-0 h-[500px] w-[500px] rounded-full bg-blue-100/50 blur-[120px]" />
-  <div className="absolute bottom-0 left-0 h-[350px] w-[350px] rounded-full bg-indigo-100/40 blur-[100px]" />
-
-  <div className="relative mx-auto grid max-w-7xl items-center gap-12 px-5 py-16 sm:px-8 lg:grid-cols-[1.1fr_0.9fr] lg:py-24">
-
-    {/* Left Content */}
-    <div className="max-w-2xl">
-      <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-blue-200 bg-white px-4 py-2 text-sm font-semibold text-[#3155a5] shadow-sm">
-        <span className="h-2 w-2 rounded-full bg-green-500" />
-        Professional Web Development Agency
+  
+       <div className="max-w-2xl">
+            <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-blue-200 bg-white px-4 py-2 text-sm font-semibold text-[#3155a5] shadow-sm">
+             <span className="h-2 w-2 rounded-full bg-green-500" />
+                Professional Web Development Agency
       </div>
 
       <h1 className="text-4xl font-bold leading-[1.15] tracking-tight text-[#14213d] sm:text-5xl lg:text-[58px]">
-        Professional Website Development Services in{" "}
-        <span className="text-[#3155a5]">Surrey</span>
+           Professional Website Development Services in{" "}
+        <span className="text-[#cc5f4d]">Surrey</span>
       </h1>
 
       <p className="mt-6 max-w-xl text-base leading-8 text-slate-600 sm:text-lg">
@@ -165,11 +157,11 @@ export default function Page() {
         your business grow.
       </p>
 
-      {/* Buttons */}
+    
       <div className="mt-9 flex flex-wrap gap-4">
         <a
           href="#contact"
-          className="inline-flex items-center justify-center gap-3 rounded-xl bg-[#3155a5] px-7 py-4 font-semibold text-white shadow-lg shadow-blue-900/15 transition hover:-translate-y-1 hover:bg-[#25458c]"
+          className="inline-flex items-center justify-center gap-3 rounded-xl bg-[#cc5f4d] px-7 py-4 font-semibold text-white shadow-lg shadow-blue-900/15 transition hover:-translate-y-1 hover:bg-[#25458c]"
         >
           Get a Free Consultation
           <ArrowRight size={19} />
@@ -183,7 +175,7 @@ export default function Page() {
         </a>
       </div>
 
-      {/* Trust indicators */}
+      
       <div className="mt-12 flex flex-wrap gap-x-8 gap-y-4 border-t border-slate-200 pt-7">
         {[
           "Custom Website Design",
@@ -198,7 +190,7 @@ export default function Page() {
       </div>
     </div>
 
-    {/* Right Side */}
+   
     <div className="relative mx-auto w-full max-w-xl">
       {/* Image */}
       <div className="overflow-hidden rounded-3xl border border-slate-200 bg-white p-3 shadow-[0_25px_70px_-25px_rgba(15,35,75,0.25)]">
@@ -209,7 +201,6 @@ export default function Page() {
         />
       </div>
 
-      {/* Floating feature card */}
       <div className="absolute -bottom-7 -left-3 flex items-center gap-4 rounded-2xl border border-slate-100 bg-white p-4 shadow-xl sm:-left-8">
         <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-blue-50 text-[#3155a5]">
           <CheckCircle2 size={25} />
@@ -225,11 +216,6 @@ export default function Page() {
   </div>
 </section>
 
-
-
-
-
-      {/* RATINGS */}
       <section className="mx-auto grid max-w-4xl grid-cols-3 divide-x divide-gray-200 px-5 py-7 text-center">
         {[["Google", "150+ Reviews", "text-blue-500"], ["Clutch", "100+ Reviews", "text-slate-800"], ["UpCity", "Top Rated Agency", "text-orange-700"]].map(([n, r, c]) => (
           <div key={n} className="flex flex-col items-center gap-1">
@@ -240,9 +226,9 @@ export default function Page() {
         ))}
       </section>
 
-      {/* PORTFOLIO SLIDER */}
+    
       <section id="portfolio" className="mx-auto max-w-5xl px-5 py-8">
-        <h2 className={h2}>Our <span className={teal}>Surrey</span> Website Development Clients Get <span className={teal}>Real Results</span></h2>
+        <h2 className={h2}>Our <span className={` text-[#cc5f4d] `}>Surrey</span> Website Development Clients Get <span className={`text-[#cc5f4d]`}>Real Results</span></h2>
         <div className="mt-6 flex items-center gap-3">
           <button onClick={() => move(-1)} aria-label="Previous project" className="rounded-full bg-[#e3efe6] p-2"><ChevronLeft size={20} /></button>
           <div className="grid flex-1 items-center gap-6 rounded-xl border border-[#eee6d3] bg-white/60 p-5 md:grid-cols-2">
@@ -272,9 +258,9 @@ export default function Page() {
         </div>
       </section>
 
-      {/* TESTIMONIALS */}
+     
       <section className="mx-auto max-w-6xl px-5 py-8">
-        <h2 className={h2}>What Our <span className={teal}>Surrey</span> Clients Say</h2>
+        <h2 className={h2}>What Our <span className={"text-[#cc5f4d]"}>Surrey</span> Clients Say</h2>
         <div className="mt-6 grid gap-4 md:grid-cols-3">
           {REVIEWS.map(([name, text]) => (
             <div key={name} className="rounded-lg border border-[#eee6d3] bg-white p-5">
@@ -289,7 +275,7 @@ export default function Page() {
         </div>
       </section>
 
-      {/* CTA WITH ZIGZAG EDGE */}
+   
       <section
         className="bg-[#c4553a] px-5 pb-12 pt-8 text-center text-white"
         style={{ clipPath: `polygon(0 0,100% 0,${Array.from({ length: 49 }, (_, i) => `${100 - (i * 100) / 48}% ${i % 2 ? "100%" : "calc(100% - 14px)"}`).join(",")})` }}
@@ -301,7 +287,7 @@ export default function Page() {
 
       {/* SERVICES */}
       <section className="mx-auto max-w-6xl px-5 py-10">
-        <h2 className={h2}>Our Website Development Services in <span className={teal}>Surrey</span></h2>
+        <h2 className={h2}>Our Website Development Services in <span className={"text-[#cc5f4d]"}>Surrey</span></h2>
         <p className="mt-2 text-center text-sm">End-to-end web solutions to help Surrey businesses build, grow and sell online.</p>
         <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {SERVICES.map(([Icon, title, text, color]) => (
