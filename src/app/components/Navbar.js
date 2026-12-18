@@ -525,7 +525,7 @@ const [cities, setCities] = useState([]);
         <Link
           key={idx}
           href={`${service.link}`}
-          className="relative px-4 py-2 text-[#ede7db] font-semibold hover:bg-[#ede7db] hover:text-[#363534] cursor-pointer"
+          className="relative text-nowrap px-4 py-2 text-[#ede7db] font-semibold hover:bg-[#ede7db] hover:text-[#363534] cursor-pointer"
           
         >
           {service.name}
