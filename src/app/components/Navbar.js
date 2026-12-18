@@ -6,11 +6,19 @@ import Popup from "./Popup";
 import Image from "next/image";
 // import { hrefFor } from "../../../public/lib/slug";
 
+const allLocation =[
+  // {name:"Surrey",link:"/location/seo-company-surrey"},
+  {name:"Brampton",link:"/location/brampton-digital-marketing-agency"},
+]
+
+
+
 export default function ResponsiveLayout() {
   const [show, setShow] = useState(null);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
 const [openService, setOpenService] = useState(false);
+const [openLocation, setOpenLoacation] = useState(false);
 const [allservices, setAllservices] = useState([]);
 const [hoveredService, setHoveredService] = useState(null);
 const [cities, setCities] = useState([]);
@@ -490,6 +498,45 @@ const [cities, setCities] = useState([]);
     </ul>
   )}
 </div>
+
+
+
+<div
+  className="relative z-[9999]"
+  onMouseEnter={() => setOpenLoacation(true)}
+  onMouseLeave={() => {
+    setOpenLoacation(false);
+    // setHoveredService(null);
+    // setCities([]);
+  }}
+>
+  {/* Trigger */}
+  <button className="w-28 h-24 flex items-center justify-center">
+    <li className="heading text-[14px] font-bungee-inline text-center">
+      My 
+       <br/>  Location
+    </li>
+  </button>
+
+  {/* Services Dropdown */}
+  {openLocation && (
+    <ul className="absolute flex flex-col left-0 top-full w-56 bg-[#363534] border border-[#363534af]">
+      {allLocation.map((service, idx) => (
+        <Link
+          key={idx}
+          href={`${service.link}`}
+          className="relative px-4 py-2 text-[#ede7db] font-semibold hover:bg-[#ede7db] hover:text-[#363534] cursor-pointer"
+          
+        >
+          {service.name}
+
+
+        </Link>
+      ))}
+    </ul>
+  )}
+</div>
+
 
             {/* <div
               className="relative inline-block group z-[99]"

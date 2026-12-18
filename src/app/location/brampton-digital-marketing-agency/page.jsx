@@ -667,7 +667,7 @@ export default function BramptonDigitalMarketingPage() {
       </section>
 
       {/* TESTIMONIALS */}
-      {/* <section className="bg-slate-950 py-20 sm:py-28">
+    <section className=" py-20 sm:py-28">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
             <SectionHeading
@@ -692,7 +692,7 @@ export default function BramptonDigitalMarketingPage() {
             {testimonials.map((item, index) => (
               <div
                 key={item.name}
-                className="rounded-3xl border border-white/10 bg-white/[0.05] p-7 transition hover:bg-white/[0.09]"
+                className="rounded-3xl border border-white/60 bg-white p-7 transition hover:bg-white/[0.09]"
               >
                 <div className="flex gap-1 text-amber-400">
                   {[1, 2, 3, 4, 5].map((star) => (
@@ -704,7 +704,7 @@ export default function BramptonDigitalMarketingPage() {
                   "
                 </div>
 
-                <p className="min-h-32 leading-8 text-slate-300">
+                <p className="min-h-32 leading-8 text-slate-800">
                   {item.quote}
                 </p>
 
@@ -715,7 +715,7 @@ export default function BramptonDigitalMarketingPage() {
                     </div>
 
                     <div>
-                      <p className="font-bold text-white">
+                      <p className="font-bold text-black/70">
                         {item.name}
                       </p>
                       <p className="mt-1 flex items-center gap-1 text-xs text-slate-400">
@@ -728,7 +728,7 @@ export default function BramptonDigitalMarketingPage() {
             ))}
           </div>
         </div>
-      </section> */}
+      </section> 
 
       {/* WHY CHOOSE US */}
       <section className="py-20 sm:py-28">
