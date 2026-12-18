@@ -19,15 +19,22 @@ import {
   FiZap,
   FiMapPin,
   FiChevronDown,
-  FiPhone,
-  FiMail,
   FiCheck,
 } from "react-icons/fi";
 
+const PAGE_URL =
+  "https://digitalpaaji.com/location/brampton-digital-marketing-agency/";
+
+const PAGE_TITLE =
+  "Brampton Digital Marketing Agency - Get Free Quote | Top Rated";
+
+const PAGE_DESCRIPTION =
+  "Digital Paaji is a leading brampton digital marketing agency, offering expert SEO, social media, branding, and web design services to help your business grow.";
+
 export const metadata = {
-  title: "Brampton Digital Marketing Agency | Digital Paaji",
-  description:
-    "Grow your Brampton business with Digital Paaji. We offer SEO, Google Ads, social media marketing, web development and AI SEO services.",
+  title: PAGE_TITLE,
+  description: PAGE_DESCRIPTION,
+
   keywords: [
     "Brampton digital marketing agency",
     "Digital marketing services in Brampton",
@@ -37,17 +44,205 @@ export const metadata = {
     "Social media marketing Brampton",
     "Web development Brampton",
   ],
+
   alternates: {
-    canonical: "https://digitalpaaji.com/brampton-digital-marketing/",
+    canonical: PAGE_URL,
   },
+
   openGraph: {
-    title: "Brampton Digital Marketing Agency | Digital Paaji",
-    description:
-      "Grow your business with result-driven digital marketing services in Brampton.",
-    url: "https://digitalpaaji.com/brampton-digital-marketing/",
+    title: PAGE_TITLE,
+    description: PAGE_DESCRIPTION,
+    url: PAGE_URL,
+    siteName: "Digital Paaji",
     type: "website",
+    locale: "en_CA",
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title: PAGE_TITLE,
+    description: PAGE_DESCRIPTION,
   },
 };
+
+// ===============================
+// STRUCTURED DATA / JSON-LD
+// ===============================
+
+const structuredData = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": `${PAGE_URL}#webpage`,
+      url: PAGE_URL,
+      name: PAGE_TITLE,
+      description: PAGE_DESCRIPTION,
+      inLanguage: "en-CA",
+      isPartOf: {
+        "@id": "https://digitalpaaji.com/#website",
+      },
+      about: {
+        "@id": "https://digitalpaaji.com/#business",
+      },
+      breadcrumb: {
+        "@id": `${PAGE_URL}#breadcrumb`,
+      },
+    },
+
+    {
+      "@type": "BreadcrumbList",
+      "@id": `${PAGE_URL}#breadcrumb`,
+      itemListElement: [
+        {
+          "@type": "ListItem",
+          position: 1,
+          name: "Home",
+          item: "https://digitalpaaji.com/",
+        },
+        {
+          "@type": "ListItem",
+          position: 2,
+          name: "Brampton Digital Marketing Agency",
+          item: PAGE_URL,
+        },
+      ],
+    },
+
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://digitalpaaji.com/#business",
+      name: "Digital Paaji",
+      url: "https://digitalpaaji.com/",
+      logo: "https://digitalpaaji.com/Images/logo2.webp",
+      telephone: "+91 86996 40752",
+      email: "hello@digitalpaaji.com",
+      priceRange: "$$",
+
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: "Brampton",
+        addressRegion: "ON",
+        addressCountry: "CA",
+      },
+
+      areaServed: [
+        {
+          "@type": "City",
+          name: "Brampton",
+        },
+        {
+          "@type": "AdministrativeArea",
+          name: "Peel Region",
+        },
+      ],
+
+      makesOffer: [
+        {
+          "@type": "Offer",
+          itemOffered: {
+            "@type": "Service",
+            name: "Search Engine Optimization (SEO)",
+          },
+        },
+        {
+          "@type": "Offer",
+          itemOffered: {
+            "@type": "Service",
+            name: "Google Ads Management",
+          },
+        },
+        {
+          "@type": "Offer",
+          itemOffered: {
+            "@type": "Service",
+            name: "Social Media Marketing",
+          },
+        },
+        {
+          "@type": "Offer",
+          itemOffered: {
+            "@type": "Service",
+            name: "Web Development",
+          },
+        },
+        {
+          "@type": "Offer",
+          itemOffered: {
+            "@type": "Service",
+            name: "AI SEO",
+          },
+        },
+      ],
+
+      sameAs: [
+        "https://share.google/j1msqCRajRIe54HZZ",
+        "https://www.facebook.com/digital.paajii/",
+        "https://in.linkedin.com/company/digital-paaji2",
+      ],
+    },
+
+    {
+      "@type": "FAQPage",
+      "@id": `${PAGE_URL}#faq`,
+
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "What does a digital marketing agency in Brampton do?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "A digital marketing agency in Brampton helps local businesses get more customers online. At Digital Paaji this includes SEO, Google Ads, social media marketing, web development and AI SEO, all planned around your business goals.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How much does digital marketing cost in Brampton?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "The cost depends on your goals, the services you need and how competitive your industry is. Digital Paaji gives a clear quote after a free consultation, so you know what you are paying for before you start.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How long does SEO take to work for a Brampton business?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Most businesses start to see early improvements in a few months, with stronger results over 6 to 12 months. Timing depends on your website, your competition and how consistently the work is done.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Do you offer Google Ads management in Brampton?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Yes. Digital Paaji sets up, manages and improves Google Ads campaigns for Brampton businesses, including keyword research, ad writing, budget control and monthly reporting.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Which businesses do you work with in Brampton?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "We work with local service businesses, shops, restaurants, clinics, trades and other small and medium businesses in Brampton and the surrounding Peel Region.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How do I get started with Digital Paaji?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Contact us for a free consultation. We review your website and goals, suggest a plan, and share a clear quote before any work begins.",
+          },
+        },
+      ],
+    },
+  ],
+};
+
+// ===============================
+// SERVICES
+// ===============================
 
 const services = [
   {
@@ -124,6 +319,10 @@ const services = [
   },
 ];
 
+// ===============================
+// BENEFITS
+// ===============================
+
 const benefits = [
   {
     number: "01",
@@ -148,6 +347,10 @@ const benefits = [
   },
 ];
 
+// ===============================
+// TESTIMONIALS
+// ===============================
+
 const testimonials = [
   {
     quote:
@@ -168,6 +371,10 @@ const testimonials = [
     location: "Brampton, ON",
   },
 ];
+
+// ===============================
+// FAQ
+// ===============================
 
 const faqs = [
   {
@@ -220,13 +427,23 @@ const faqs = [
       "We track key performance indicators such as website traffic, keyword rankings, conversion rates, qualified leads, cost per acquisition and return on ad spend (ROAS). These insights help us refine campaigns and improve performance.",
   },
   {
-    question: "Does Digital Paaji offer AI SEO and Generative Engine Optimization (GEO)?",
+    question:
+      "Does Digital Paaji offer AI SEO and Generative Engine Optimization (GEO)?",
     answer:
       "Yes, our Brampton digital marketing agency offers AI SEO and Generative Engine Optimization (GEO) services designed to improve brand discoverability across AI-powered search platforms such as ChatGPT, Google AI Overviews, Gemini and Perplexity.",
   },
 ];
 
-function SectionHeading({ tag, title, description, center = false }) {
+// ===============================
+// REUSABLE SECTION HEADING
+// ===============================
+
+function SectionHeading({
+  tag,
+  title,
+  description,
+  center = false,
+}) {
   return (
     <div
       className={`max-w-3xl ${
@@ -237,7 +454,6 @@ function SectionHeading({ tag, title, description, center = false }) {
         <span className="h-2 w-2 rounded-full bg-blue-600" />
         {tag}
       </span>
-
 
       <h2 className="mt-5 text-3xl font-extrabold leading-tight tracking-tight text-slate-900 sm:text-4xl lg:text-[42px]">
         {title}
@@ -251,6 +467,10 @@ function SectionHeading({ tag, title, description, center = false }) {
     </div>
   );
 }
+
+// ===============================
+// CONSULTATION SECTION
+// ===============================
 
 function ConsultationSection() {
   return (
@@ -315,9 +535,24 @@ function ConsultationSection() {
   );
 }
 
+// ===============================
+// MAIN PAGE
+// ===============================
+
 export default function BramptonDigitalMarketingPage() {
   return (
     <main className="overflow-hidden bg-white text-slate-900">
+
+      {/* JSON-LD SCHEMA */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(structuredData).replace(
+            /</g,
+            "\\u003c"
+          ),
+        }}
+      />
 
       {/* HERO SECTION */}
       <section className="relative overflow-hidden bg-slate-950">
@@ -470,7 +705,7 @@ export default function BramptonDigitalMarketingPage() {
         </div>
       </section>
 
-      {/* CONSULTATION SECTION - BELOW HERO */}
+      {/* CONSULTATION */}
       <ConsultationSection />
 
       {/* INTRODUCTION */}
@@ -667,7 +902,7 @@ export default function BramptonDigitalMarketingPage() {
       </section>
 
       {/* TESTIMONIALS */}
-    <section className=" py-20 sm:py-28">
+      <section className="py-20 sm:py-28">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
             <SectionHeading
@@ -677,11 +912,9 @@ export default function BramptonDigitalMarketingPage() {
             />
 
             <div className="flex items-center gap-2 text-sm font-semibold text-amber-400">
-              <FiStar className="fill-amber-400" />
-              <FiStar className="fill-amber-400" />
-              <FiStar className="fill-amber-400" />
-              <FiStar className="fill-amber-400" />
-              <FiStar className="fill-amber-400" />
+              {[1, 2, 3, 4, 5].map((star) => (
+                <FiStar key={star} className="fill-amber-400" />
+              ))}
               <span className="ml-2 text-slate-400">
                 Client feedback
               </span>
@@ -689,10 +922,10 @@ export default function BramptonDigitalMarketingPage() {
           </div>
 
           <div className="mt-14 grid gap-6 md:grid-cols-3">
-            {testimonials.map((item, index) => (
+            {testimonials.map((item) => (
               <div
                 key={item.name}
-                className="rounded-3xl border border-white/60 bg-white p-7 transition hover:bg-white/[0.09]"
+                className="rounded-3xl border border-slate-200 bg-white p-7 transition hover:shadow-lg"
               >
                 <div className="flex gap-1 text-amber-400">
                   {[1, 2, 3, 4, 5].map((star) => (
@@ -704,18 +937,18 @@ export default function BramptonDigitalMarketingPage() {
                   "
                 </div>
 
-                <p className="min-h-32 leading-8 text-slate-800">
+                <p className="min-h-32 leading-8 text-slate-700">
                   {item.quote}
                 </p>
 
-                <div className="mt-8 border-t border-white/10 pt-6">
+                <div className="mt-8 border-t border-slate-100 pt-6">
                   <div className="flex items-center gap-3">
                     <div className="flex h-11 w-11 items-center justify-center rounded-full bg-gradient-to-br from-blue-500 to-indigo-600 font-bold text-white">
                       {item.name.charAt(0)}
                     </div>
 
                     <div>
-                      <p className="font-bold text-black/70">
+                      <p className="font-bold text-slate-900">
                         {item.name}
                       </p>
                       <p className="mt-1 flex items-center gap-1 text-xs text-slate-400">
@@ -728,7 +961,7 @@ export default function BramptonDigitalMarketingPage() {
             ))}
           </div>
         </div>
-      </section> 
+      </section>
 
       {/* WHY CHOOSE US */}
       <section className="py-20 sm:py-28">
@@ -891,10 +1124,12 @@ export default function BramptonDigitalMarketingPage() {
             <h3 className="text-xl font-extrabold text-slate-900">
               Still Have Questions?
             </h3>
+
             <p className="mt-3 text-sm leading-7 text-slate-600">
               Contact Digital Paaji to discuss your digital marketing
               requirements.
             </p>
+
             <Link
               href="/contact/"
               className="mt-5 inline-flex items-center gap-2 font-bold text-blue-700 hover:underline"
@@ -904,7 +1139,6 @@ export default function BramptonDigitalMarketingPage() {
           </div>
         </div>
       </section>
-
     </main>
   );
 }
