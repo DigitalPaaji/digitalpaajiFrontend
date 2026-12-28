@@ -1,6 +1,9 @@
 
 import React from "react";
-import Link from "next/link";
+import Link from "next/link"; 
+
+
+
 import {
   FiArrowRight,
   FiArrowUpRight,
@@ -21,17 +24,14 @@ import {
   FiChevronDown,
   FiCheck,
 } from "react-icons/fi";
+ 
+const PAGE_URL = "https://digitalpaaji.com/location/brampton-digital-marketing-agency/";
+ 
+const PAGE_TITLE = "Brampton Digital Marketing Agency - Get Free Quote | Top Rated";
 
-const PAGE_URL =
-  "https://digitalpaaji.com/location/brampton-digital-marketing-agency/";
+const PAGE_DESCRIPTION = "Digital Paaji is a leading brampton digital marketing agency, offering expert SEO, social media, branding, and web design services to help your business grow.";
 
-const PAGE_TITLE =
-  "Brampton Digital Marketing Agency - Get Free Quote | Top Rated";
-
-const PAGE_DESCRIPTION =
-  "Digital Paaji is a leading brampton digital marketing agency, offering expert SEO, social media, branding, and web design services to help your business grow.";
-
-export const metadata = {
+export const  metadata = {
   title: PAGE_TITLE,
   description: PAGE_DESCRIPTION,
 

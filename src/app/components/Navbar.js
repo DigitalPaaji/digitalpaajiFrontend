@@ -9,6 +9,15 @@ import Image from "next/image";
 const allLocation =[
   // {name:"Surrey",link:"/location/seo-company-surrey"},
   {name:"Brampton Digital Marketing Agency",link:"/location/brampton-digital-marketing-agency"},
+  {name:"Ecommerce Website Development in Brampton",link:"/location/ecommerce-website-development-brampton"},
+  {name:"SEO Services in Brampton",link:"/location/seo-services-in-brampton"},
+  {name:"Digital Marketing Company in Brampton",link:"/location/digital-marketing-company-in-brampton"},
+  {name:"Website Development in Brampton",link:"/location/website-development-in-brampton"},
+  {name:"SEO Company in Brampton",link:"/location/seo-company-in-brampton"},
+  {name:"AI SEO Services in Brampton",link:"/location/ai-seo-services-in-brampton"},
+  {name:"Graphic Designing Services in Brampton",link:"/location/graphic-designing-services-in-brampton"},
+  {name:"Google Ads Agency in Brampton",link:"/location/google-ads-agency-in-brampton"},
+  {name:"PPC Services in Brampton",link:"/location/ppc-services-in-brampton"},
 ]
 
 
