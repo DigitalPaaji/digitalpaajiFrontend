@@ -2,6 +2,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
+    <!-- Brampton Location Pages -->
     <url>
         <loc>https://digitalpaaji.com/location/brampton-digital-marketing-agency/</loc>
         <changefreq>monthly</changefreq>
@@ -61,24 +62,90 @@
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
-<url><loc>https://yourwebsite.com/about/</loc><lastmod>2026-12-26T09:35:31.922Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://yourwebsite.com/admin/academy/</loc><lastmod>2026-12-26T09:35:31.924Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://yourwebsite.com/admin/add/</loc><lastmod>2026-12-26T09:35:31.924Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://yourwebsite.com/admin/auth/login/</loc><lastmod>2026-12-26T09:35:31.924Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://yourwebsite.com/admin/company/</loc><lastmod>2026-12-26T09:35:31.924Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://yourwebsite.com/admin/</loc><lastmod>2026-12-26T09:35:31.924Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://yourwebsite.com/contact/</loc><lastmod>2026-12-26T09:35:31.924Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://yourwebsite.com/digital-marketing/</loc><lastmod>2026-12-26T09:35:31.924Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://yourwebsite.com/graphic-designing/</loc><lastmod>2026-12-26T09:35:31.924Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://yourwebsite.com/location/brampton-digital-marketing-agency/</loc><lastmod>2026-12-26T09:35:31.924Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://yourwebsite.com/location/seo-company-surrey/</loc><lastmod>2026-12-26T09:35:31.924Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://yourwebsite.com/packages/</loc><lastmod>2026-12-26T09:35:31.924Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://yourwebsite.com/</loc><lastmod>2026-12-26T09:35:31.924Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://yourwebsite.com/privacy-policy/</loc><lastmod>2026-12-26T09:35:31.924Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://yourwebsite.com/search-engine-optimization/</loc><lastmod>2026-12-26T09:35:31.924Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://yourwebsite.com/services/</loc><lastmod>2026-12-26T09:35:31.924Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://yourwebsite.com/social-media-marketing/</loc><lastmod>2026-12-26T09:35:31.924Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://yourwebsite.com/video-production/</loc><lastmod>2026-12-26T09:35:31.924Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://yourwebsite.com/web-development/</loc><lastmod>2026-12-26T09:35:31.924Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://yourwebsite.com/work/</loc><lastmod>2026-12-26T09:35:31.924Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+
+    <!-- Other Website Pages -->
+    <url>
+        <loc>https://digitalpaaji.com/</loc>
+        <changefreq>weekly</changefreq>
+        <priority>1.0</priority>
+    </url>
+
+    <url>
+        <loc>https://digitalpaaji.com/about/</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+
+    <url>
+        <loc>https://digitalpaaji.com/contact/</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>https://digitalpaaji.com/digital-marketing/</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>https://digitalpaaji.com/graphic-designing/</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>https://digitalpaaji.com/location/seo-company-surrey/</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>https://digitalpaaji.com/packages/</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+
+    <url>
+        <loc>https://digitalpaaji.com/privacy-policy/</loc>
+        <changefreq>yearly</changefreq>
+        <priority>0.3</priority>
+    </url>
+
+    <url>
+        <loc>https://digitalpaaji.com/search-engine-optimization/</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>https://digitalpaaji.com/services/</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>https://digitalpaaji.com/social-media-marketing/</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>https://digitalpaaji.com/video-production/</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>https://digitalpaaji.com/web-development/</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>https://digitalpaaji.com/work/</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+
 </urlset>
