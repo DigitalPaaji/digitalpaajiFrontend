@@ -1,9 +1,7 @@
-# *
+# Digital Paaji - Robots.txt
+
 User-agent: *
 Allow: /
 
-# Host
-Host: https://yourwebsite.com
-
-# Sitemaps
-Sitemap: https://yourwebsite.com/sitemap.xml
+# XML Sitemap
+Sitemap: https://digitalpaaji.com/sitemap.xml
